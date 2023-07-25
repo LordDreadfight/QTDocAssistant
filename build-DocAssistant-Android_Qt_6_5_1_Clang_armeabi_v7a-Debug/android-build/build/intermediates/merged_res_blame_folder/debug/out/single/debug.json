@@ -1,0 +1,218 @@
+[
+    {
+        "merged": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\drawable-hdpi_logo.png.flat",
+        "source": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-android-build-7:\\drawable-hdpi\\logo.png"
+    },
+    {
+        "merged": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\drawable-xxhdpi_logo_land.png.flat",
+        "source": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-android-build-7:\\drawable-xxhdpi\\logo_land.png"
+    },
+    {
+        "merged": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\drawable-xhdpi_logo_land.png.flat",
+        "source": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-android-build-7:\\drawable-xhdpi\\logo_land.png"
+    },
+    {
+        "merged": "qtproject.docassistant-merged_res-6:/drawable-hdpi_logo_port.png.flat",
+        "source": "qtproject.docassistant-android-build-7:/drawable-hdpi/logo_port.png"
+    },
+    {
+        "merged": "qtproject.docassistant-merged_res-6:/drawable-ldpi_logo.png.flat",
+        "source": "qtproject.docassistant-android-build-7:/drawable-ldpi/logo.png"
+    },
+    {
+        "merged": "qtproject.docassistant-merged_res-6:/drawable-ldpi_logo_port.png.flat",
+        "source": "qtproject.docassistant-android-build-7:/drawable-ldpi/logo_port.png"
+    },
+    {
+        "merged": "qtproject.docassistant-merged_res-6:/drawable-xhdpi_icon.png.flat",
+        "source": "qtproject.docassistant-android-build-7:/drawable-xhdpi/icon.png"
+    },
+    {
+        "merged": "qtproject.docassistant-merged_res-6:/drawable-mdpi_logo.png.flat",
+        "source": "qtproject.docassistant-android-build-7:/drawable-mdpi/logo.png"
+    },
+    {
+        "merged": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\drawable-xhdpi_logo_port.png.flat",
+        "source": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-android-build-7:\\drawable-xhdpi\\logo_port.png"
+    },
+    {
+        "merged": "qtproject.docassistant-merged_res-6:/drawable-xxxhdpi_logo_land.png.flat",
+        "source": "qtproject.docassistant-android-build-7:/drawable-xxxhdpi/logo_land.png"
+    },
+    {
+        "merged": "qtproject.docassistant-merged_res-6:/drawable-mdpi_icon.png.flat",
+        "source": "qtproject.docassistant-android-build-7:/drawable-mdpi/icon.png"
+    },
+    {
+        "merged": "qtproject.docassistant-merged_res-6:/drawable-ldpi_logo_land.png.flat",
+        "source": "qtproject.docassistant-android-build-7:/drawable-ldpi/logo_land.png"
+    },
+    {
+        "merged": "qtproject.docassistant-merged_res-6:/drawable-hdpi_logo_land.png.flat",
+        "source": "qtproject.docassistant-android-build-7:/drawable-hdpi/logo_land.png"
+    },
+    {
+        "merged": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\drawable-mdpi_logo_port.png.flat",
+        "source": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-android-build-7:\\drawable-mdpi\\logo_port.png"
+    },
+    {
+        "merged": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\drawable-xxhdpi_logo.png.flat",
+        "source": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-android-build-7:\\drawable-xxhdpi\\logo.png"
+    },
+    {
+        "merged": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\drawable-xxxhdpi_logo_land.png.flat",
+        "source": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-android-build-7:\\drawable-xxxhdpi\\logo_land.png"
+    },
+    {
+        "merged": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\drawable-mdpi_logo_land.png.flat",
+        "source": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-android-build-7:\\drawable-mdpi\\logo_land.png"
+    },
+    {
+        "merged": "qtproject.docassistant-merged_res-6:/drawable-mdpi_logo_port.png.flat",
+        "source": "qtproject.docassistant-android-build-7:/drawable-mdpi/logo_port.png"
+    },
+    {
+        "merged": "qtproject.docassistant-merged_res-6:/drawable-xxhdpi_logo_port.png.flat",
+        "source": "qtproject.docassistant-android-build-7:/drawable-xxhdpi/logo_port.png"
+    },
+    {
+        "merged": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\drawable-mdpi_logo.png.flat",
+        "source": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-android-build-7:\\drawable-mdpi\\logo.png"
+    },
+    {
+        "merged": "qtproject.docassistant-merged_res-6:/drawable-xhdpi_logo_port.png.flat",
+        "source": "qtproject.docassistant-android-build-7:/drawable-xhdpi/logo_port.png"
+    },
+    {
+        "merged": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\drawable-hdpi_logo_port.png.flat",
+        "source": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-android-build-7:\\drawable-hdpi\\logo_port.png"
+    },
+    {
+        "merged": "qtproject.docassistant-merged_res-6:/drawable-hdpi_icon.png.flat",
+        "source": "qtproject.docassistant-android-build-7:/drawable-hdpi/icon.png"
+    },
+    {
+        "merged": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\drawable-ldpi_logo_port.png.flat",
+        "source": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-android-build-7:\\drawable-ldpi\\logo_port.png"
+    },
+    {
+        "merged": "qtproject.docassistant-merged_res-6:/drawable-xxxhdpi_icon.png.flat",
+        "source": "qtproject.docassistant-android-build-7:/drawable-xxxhdpi/icon.png"
+    },
+    {
+        "merged": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\drawable-ldpi_icon.png.flat",
+        "source": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-android-build-7:\\drawable-ldpi\\icon.png"
+    },
+    {
+        "merged": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\drawable-ldpi_logo_land.png.flat",
+        "source": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-android-build-7:\\drawable-ldpi\\logo_land.png"
+    },
+    {
+        "merged": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\drawable_splashscreen_land.xml.flat",
+        "source": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-android-build-7:\\drawable\\splashscreen_land.xml"
+    },
+    {
+        "merged": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\drawable-xhdpi_icon.png.flat",
+        "source": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-android-build-7:\\drawable-xhdpi\\icon.png"
+    },
+    {
+        "merged": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\drawable-hdpi_logo_land.png.flat",
+        "source": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-android-build-7:\\drawable-hdpi\\logo_land.png"
+    },
+    {
+        "merged": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\drawable-xxxhdpi_icon.png.flat",
+        "source": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-android-build-7:\\drawable-xxxhdpi\\icon.png"
+    },
+    {
+        "merged": "qtproject.docassistant-merged_res-6:/drawable-xxhdpi_logo_land.png.flat",
+        "source": "qtproject.docassistant-android-build-7:/drawable-xxhdpi/logo_land.png"
+    },
+    {
+        "merged": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\drawable_splashscreen.xml.flat",
+        "source": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-android-build-7:\\drawable\\splashscreen.xml"
+    },
+    {
+        "merged": "qtproject.docassistant-merged_res-6:/drawable-xxhdpi_icon.png.flat",
+        "source": "qtproject.docassistant-android-build-7:/drawable-xxhdpi/icon.png"
+    },
+    {
+        "merged": "qtproject.docassistant-merged_res-6:/drawable_splashscreen_port.xml.flat",
+        "source": "qtproject.docassistant-android-build-7:/drawable/splashscreen_port.xml"
+    },
+    {
+        "merged": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\drawable-ldpi_logo.png.flat",
+        "source": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-android-build-7:\\drawable-ldpi\\logo.png"
+    },
+    {
+        "merged": "qtproject.docassistant-merged_res-6:/drawable_splashscreen.xml.flat",
+        "source": "qtproject.docassistant-android-build-7:/drawable/splashscreen.xml"
+    },
+    {
+        "merged": "qtproject.docassistant-merged_res-6:/drawable-xhdpi_logo.png.flat",
+        "source": "qtproject.docassistant-android-build-7:/drawable-xhdpi/logo.png"
+    },
+    {
+        "merged": "qtproject.docassistant-merged_res-6:/drawable-xxhdpi_logo.png.flat",
+        "source": "qtproject.docassistant-android-build-7:/drawable-xxhdpi/logo.png"
+    },
+    {
+        "merged": "qtproject.docassistant-merged_res-6:/drawable-hdpi_logo.png.flat",
+        "source": "qtproject.docassistant-android-build-7:/drawable-hdpi/logo.png"
+    },
+    {
+        "merged": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\drawable-hdpi_icon.png.flat",
+        "source": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-android-build-7:\\drawable-hdpi\\icon.png"
+    },
+    {
+        "merged": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\drawable-xhdpi_logo.png.flat",
+        "source": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-android-build-7:\\drawable-xhdpi\\logo.png"
+    },
+    {
+        "merged": "qtproject.docassistant-merged_res-6:/drawable-xxxhdpi_logo_port.png.flat",
+        "source": "qtproject.docassistant-android-build-7:/drawable-xxxhdpi/logo_port.png"
+    },
+    {
+        "merged": "qtproject.docassistant-merged_res-6:/drawable-xhdpi_logo_land.png.flat",
+        "source": "qtproject.docassistant-android-build-7:/drawable-xhdpi/logo_land.png"
+    },
+    {
+        "merged": "qtproject.docassistant-merged_res-6:/drawable_splashscreen_land.xml.flat",
+        "source": "qtproject.docassistant-android-build-7:/drawable/splashscreen_land.xml"
+    },
+    {
+        "merged": "qtproject.docassistant-merged_res-6:/drawable-xxxhdpi_logo.png.flat",
+        "source": "qtproject.docassistant-android-build-7:/drawable-xxxhdpi/logo.png"
+    },
+    {
+        "merged": "qtproject.docassistant-merged_res-6:/drawable-ldpi_icon.png.flat",
+        "source": "qtproject.docassistant-android-build-7:/drawable-ldpi/icon.png"
+    },
+    {
+        "merged": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\drawable_splashscreen_port.xml.flat",
+        "source": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-android-build-7:\\drawable\\splashscreen_port.xml"
+    },
+    {
+        "merged": "qtproject.docassistant-merged_res-6:/drawable-mdpi_logo_land.png.flat",
+        "source": "qtproject.docassistant-android-build-7:/drawable-mdpi/logo_land.png"
+    },
+    {
+        "merged": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\drawable-xxxhdpi_logo.png.flat",
+        "source": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-android-build-7:\\drawable-xxxhdpi\\logo.png"
+    },
+    {
+        "merged": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\drawable-xxxhdpi_logo_port.png.flat",
+        "source": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-android-build-7:\\drawable-xxxhdpi\\logo_port.png"
+    },
+    {
+        "merged": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\drawable-xxhdpi_icon.png.flat",
+        "source": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-android-build-7:\\drawable-xxhdpi\\icon.png"
+    },
+    {
+        "merged": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\drawable-mdpi_icon.png.flat",
+        "source": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-android-build-7:\\drawable-mdpi\\icon.png"
+    },
+    {
+        "merged": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\drawable-xxhdpi_logo_port.png.flat",
+        "source": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-android-build-7:\\drawable-xxhdpi\\logo_port.png"
+    }
+]

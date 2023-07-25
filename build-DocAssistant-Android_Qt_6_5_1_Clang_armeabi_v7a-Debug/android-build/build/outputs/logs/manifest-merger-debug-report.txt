@@ -1,0 +1,165 @@
+-- Merging decision tree log ---
+manifest
+ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:2:1-45:12
+INJECTED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:2:1-45:12
+INJECTED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:2:1-45:12
+INJECTED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:2:1-45:12
+INJECTED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:2:1-45:12
+INJECTED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:2:1-45:12
+INJECTED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:2:1-45:12
+	package
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:2:70-102
+		INJECTED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml
+		INJECTED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml
+	android:versionName
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:2:158-189
+		INJECTED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml
+		INJECTED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml
+	xmlns:android
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:2:11-69
+	android:versionCode
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:2:134-157
+		INJECTED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml
+		INJECTED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml
+	android:installLocation
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:2:103-133
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:3:5-79
+	android:name
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:3:22-76
+uses-permission#android.permission.CAMERA
+ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:4:5-65
+	android:name
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:4:22-62
+uses-permission#android.permission.RECORD_AUDIO
+ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:5:5-71
+	android:name
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:5:22-68
+uses-permission#android.permission.BLUETOOTH
+ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:6:5-68
+	android:name
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:6:22-65
+uses-permission#android.permission.MODIFY_AUDIO_SETTINGS
+ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:7:5-80
+	android:name
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:7:22-77
+uses-permission#android.permission.INTERNET
+ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:8:5-67
+	android:name
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:8:22-64
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:9:5-81
+	android:name
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:9:22-78
+supports-screens
+ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:11:5-135
+	android:largeScreens
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:11:49-76
+	android:smallScreens
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:11:106-133
+	android:normalScreens
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:11:77-105
+	android:anyDensity
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:11:23-48
+application
+ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:12:5-40:19
+	android:requestLegacyExternalStorage
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:12:145-188
+	android:label
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:12:116-144
+	android:hardwareAccelerated
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:12:81-115
+	android:icon
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:12:293-322
+	android:allowBackup
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:12:235-261
+	android:allowNativeHeapPointerTagging
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:12:189-234
+	android:fullBackupOnly
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:12:262-292
+	android:name
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:12:18-80
+activity#org.qtproject.qt.android.bindings.QtActivity
+ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:13:9-39:20
+	android:screenOrientation
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:13:309-345
+	android:label
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:13:249-277
+	android:launchMode
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:13:278-308
+	android:exported
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:13:346-369
+	android:configChanges
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:13:79-248
+	android:theme
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:13:370-410
+	android:name
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:13:19-78
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:14:13-17:29
+action#android.intent.action.MAIN
+ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:15:17-68
+	android:name
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:15:25-66
+category#android.intent.category.LAUNCHER
+ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:16:17-76
+	android:name
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:16:27-74
+meta-data#android.app.lib_name
+ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:18:13-90
+	android:value
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:18:60-88
+	android:name
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:18:24-59
+meta-data#android.app.arguments
+ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:19:13-79
+	android:value
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:19:61-77
+	android:name
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:19:24-60
+meta-data#android.app.extract_android_style
+ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:20:13-98
+	android:value
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:20:73-96
+	android:name
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:20:24-72
+meta-data#android.app.splash_screen_drawable
+ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:21:13-117
+	android:resource
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:21:74-115
+	android:name
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:21:24-73
+meta-data#android.app.splash_screen_drawable_portrait
+ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:22:13-131
+	android:resource
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:22:83-129
+	android:name
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:22:24-82
+meta-data#android.app.splash_screen_drawable_landscape
+ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:23:13-132
+	android:resource
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:23:84-130
+	android:name
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:23:24-83
+uses-permission#android.permission.DIAGNOSTIC
+ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:41:1-64
+	android:name
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:41:18-62
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:44:5-79
+	android:name
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:44:22-77
+uses-sdk
+INJECTED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml
+INJECTED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml
+INJECTED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml
+INJECTED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml
+		INJECTED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml
+		ADDED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml
+		INJECTED from E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml

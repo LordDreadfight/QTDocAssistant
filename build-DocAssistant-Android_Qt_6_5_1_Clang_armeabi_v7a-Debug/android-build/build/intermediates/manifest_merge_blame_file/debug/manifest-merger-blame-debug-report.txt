@@ -1,0 +1,235 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="qtproject.docassistant"
+4    android:installLocation="auto"
+5    android:versionCode="1"
+6    android:versionName="mincemeat" >
+7
+8    <uses-sdk
+9        android:minSdkVersion="23"
+9-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml
+10        android:targetSdkVersion="31" />
+10-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml
+11
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:3:5-79
+12-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:3:22-76
+13    <uses-permission android:name="android.permission.CAMERA" />
+13-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:4:5-65
+13-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:4:22-62
+14    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+14-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:5:5-71
+14-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:5:22-68
+15    <uses-permission android:name="android.permission.BLUETOOTH" />
+15-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:6:5-68
+15-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:6:22-65
+16    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+16-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:7:5-80
+16-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:7:22-77
+17    <uses-permission android:name="android.permission.INTERNET" />
+17-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:8:5-67
+17-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:8:22-64
+18    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+18-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:9:5-81
+18-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:9:22-78
+19
+20    <supports-screens
+20-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:11:5-135
+21        android:anyDensity="true"
+21-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:11:23-48
+22        android:largeScreens="true"
+22-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:11:49-76
+23        android:normalScreens="true"
+23-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:11:77-105
+24        android:smallScreens="true" />
+24-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:11:106-133
+25
+26    <uses-permission android:name="android.permission.DIAGNOSTIC" />
+26-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:41:1-64
+26-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:41:18-62
+27    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+27-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:9:5-81
+27-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:9:22-78
+28    <uses-permission android:name="android.permission.CAMERA" />
+28-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:4:5-65
+28-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:4:22-62
+29    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+29-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:44:5-79
+29-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:44:22-77
+30
+31    <application
+31-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:12:5-40:19
+32        android:name="org.qtproject.qt.android.bindings.QtApplication"
+32-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:12:18-80
+33        android:allowBackup="true"
+33-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:12:235-261
+34        android:allowNativeHeapPointerTagging="false"
+34-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:12:189-234
+35        android:debuggable="true"
+36        android:fullBackupOnly="false"
+36-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:12:262-292
+37        android:hardwareAccelerated="true"
+37-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:12:81-115
+38        android:icon="@drawable/icon"
+38-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:12:293-322
+39        android:label="DocAssistant"
+39-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:12:116-144
+40        android:requestLegacyExternalStorage="true" >
+40-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:12:145-188
+41        <activity
+41-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:13:9-39:20
+42            android:name="org.qtproject.qt.android.bindings.QtActivity"
+42-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:13:19-78
+43            android:configChanges="orientation|uiMode|screenLayout|screenSize|smallestScreenSize|layoutDirection|locale|fontScale|keyboard|keyboardHidden|navigation|mcc|mnc|density"
+43-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:13:79-248
+44            android:exported="true"
+44-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:13:346-369
+45            android:label="DocAssistant"
+45-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:13:249-277
+46            android:launchMode="singleTop"
+46-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:13:278-308
+47            android:screenOrientation="portrait"
+47-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:13:309-345
+48            android:theme="@style/splashScreenTheme" >
+48-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:13:370-410
+49            <intent-filter>
+49-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:14:13-17:29
+50                <action android:name="android.intent.action.MAIN" />
+50-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:15:17-68
+50-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:15:25-66
+51
+52                <category android:name="android.intent.category.LAUNCHER" />
+52-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:16:17-76
+52-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:16:27-74
+53            </intent-filter>
+54
+55            <meta-data
+55-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:18:13-90
+56                android:name="android.app.lib_name"
+56-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:18:24-59
+57                android:value="DocAssistant" />
+57-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:18:60-88
+58            <meta-data
+58-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:19:13-79
+59                android:name="android.app.arguments"
+59-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:19:24-60
+60                android:value="" />
+60-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:19:61-77
+61            <meta-data
+61-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:20:13-98
+62                android:name="android.app.extract_android_style"
+62-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:20:24-72
+63                android:value="minimal" />
+63-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:20:73-96
+64            <meta-data
+64-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:21:13-117
+65                android:name="android.app.splash_screen_drawable"
+65-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:21:24-73
+66                android:resource="@drawable/splashscreen" />
+66-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:21:74-115
+67            <meta-data
+67-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:22:13-131
+68                android:name="android.app.splash_screen_drawable_portrait"
+68-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:22:24-82
+69                android:resource="@drawable/splashscreen_port" />
+69-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:22:83-129
+70            <meta-data
+70-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:23:13-132
+71                android:name="android.app.splash_screen_drawable_landscape"
+71-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:23:24-83
+72                android:resource="@drawable/splashscreen_land" />
+72-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:23:84-130
+73            <meta-data
+73-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:21:13-117
+74                android:name="android.app.splash_screen_drawable"
+74-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:21:24-73
+75                android:resource="@drawable/splashscreen" />
+75-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:21:74-115
+76            <meta-data
+76-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:22:13-131
+77                android:name="android.app.splash_screen_drawable_portrait"
+77-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:22:24-82
+78                android:resource="@drawable/splashscreen_port" />
+78-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:22:83-129
+79            <meta-data
+79-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:23:13-132
+80                android:name="android.app.splash_screen_drawable_landscape"
+80-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:23:24-83
+81                android:resource="@drawable/splashscreen_land" />
+81-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:23:84-130
+82            <meta-data
+82-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:21:13-117
+83                android:name="android.app.splash_screen_drawable"
+83-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:21:24-73
+84                android:resource="@drawable/splashscreen" />
+84-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:21:74-115
+85            <meta-data
+85-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:22:13-131
+86                android:name="android.app.splash_screen_drawable_portrait"
+86-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:22:24-82
+87                android:resource="@drawable/splashscreen_port" />
+87-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:22:83-129
+88            <meta-data
+88-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:23:13-132
+89                android:name="android.app.splash_screen_drawable_landscape"
+89-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:23:24-83
+90                android:resource="@drawable/splashscreen_land" />
+90-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:23:84-130
+91            <meta-data
+91-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:21:13-117
+92                android:name="android.app.splash_screen_drawable"
+92-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:21:24-73
+93                android:resource="@drawable/splashscreen" />
+93-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:21:74-115
+94            <meta-data
+94-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:22:13-131
+95                android:name="android.app.splash_screen_drawable_portrait"
+95-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:22:24-82
+96                android:resource="@drawable/splashscreen_port" />
+96-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:22:83-129
+97            <meta-data
+97-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:23:13-132
+98                android:name="android.app.splash_screen_drawable_landscape"
+98-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:23:24-83
+99                android:resource="@drawable/splashscreen_land" />
+99-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:23:84-130
+100            <meta-data
+100-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:21:13-117
+101                android:name="android.app.splash_screen_drawable"
+101-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:21:24-73
+102                android:resource="@drawable/splashscreen" />
+102-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:21:74-115
+103            <meta-data
+103-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:22:13-131
+104                android:name="android.app.splash_screen_drawable_portrait"
+104-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:22:24-82
+105                android:resource="@drawable/splashscreen_port" />
+105-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:22:83-129
+106            <meta-data
+106-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:23:13-132
+107                android:name="android.app.splash_screen_drawable_landscape"
+107-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:23:24-83
+108                android:resource="@drawable/splashscreen_land" />
+108-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:23:84-130
+109            <meta-data
+109-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:21:13-117
+110                android:name="android.app.splash_screen_drawable"
+110-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:21:24-73
+111                android:resource="@drawable/splashscreen" />
+111-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:21:74-115
+112            <meta-data
+112-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:22:13-131
+113                android:name="android.app.splash_screen_drawable_portrait"
+113-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:22:24-82
+114                android:resource="@drawable/splashscreen_port" />
+114-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:22:83-129
+115            <meta-data
+115-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:23:13-132
+116                android:name="android.app.splash_screen_drawable_landscape"
+116-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:23:24-83
+117                android:resource="@drawable/splashscreen_land" />
+117-->E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\AndroidManifest.xml:23:84-130
+118        </activity>
+119    </application>
+120
+121</manifest>
