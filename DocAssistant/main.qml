@@ -2,14 +2,14 @@ import QtQuick
 import QtQuick.Window
 import QtQuick.Controls
 import QtMultimedia
-import camhan
+import Qt.labs.platform
 Window {
     width: 540
     height: 1200
     visible: true
     title: "Scanstuff"
     id: root
-
+    property int animationDuration: 50
     Rectangle{
         id: topbar
         color: "#161616"
@@ -152,7 +152,7 @@ Window {
             onExited: parent.color="#32cd32"
             onClicked: {
                 cameraPreview_s.visible = true
-                camera.start()
+                m_camera.start()
             }
         }
     }
@@ -164,7 +164,6 @@ Window {
         }
 
     }
-    property int animationDuration: 0
     ParallelAnimation{
         id: drawrBtnOpenAnimation
         RotationAnimation{
@@ -405,25 +404,17 @@ Window {
             }
         }
     }
-    CaptureSession {
-        id: captureSession
-        camera: Camera {
-            id: camera
-        }
-        imageCapture: ImageCapture {
-            // Configure the image capture component
-            onErrorOccurred: function(requestId, error, message) {
-                console.log("Error occurred", requestId, error, message);
-            }
-            onImageCaptured: function(requestId, previewImage) {
-                console.log("Image captured", requestId, previewImage);
-            }
-            onImageSaved: function(requestId, path) {
-                console.log("Image saved", requestId, path);
-            }
+
+    CaptureSession{
+        camera: Camera{
+            id: m_camera
         }
         videoOutput: viewfinder
+        imageCapture: ImageCapture{
+            id: m_imageCapture
+        }
     }
+
     Item{
         id: cameraPreview_s
         visible: false
@@ -454,7 +445,10 @@ Window {
                 anchors.fill: parent
                 onEntered: parent.color="#00ff00"
                 onExited: parent.color="#32cd32"
-                onClicked: CameraHandler.takePhoto()
+                onClicked: {
+                    logSumStuff(m_imageCapture.readyForCapture)
+                    m_imageCapture.captureToFile(StandardPaths.PicturesLocation + "test.jpg")
+                }
             }
         }
 

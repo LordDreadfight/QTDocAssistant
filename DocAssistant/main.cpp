@@ -2,7 +2,6 @@
 #include <QQmlApplicationEngine>
 #include <QQmlContext>
 #include <consolehandler.h>
-#include <camerahandler.h>
 
 int main(int argc, char *argv[])
 {
@@ -11,9 +10,6 @@ int main(int argc, char *argv[])
 #endif
     QGuiApplication app(argc, argv);
     QQmlApplicationEngine engine;
-    ConsoleHandler consoleHandler;
-    engine.rootContext()->setContextProperty("ConsoleHandler", &consoleHandler);
-    qmlRegisterType<camerahandler>("camhan", 1, 0, "CameraHandler");
     const QUrl url(QStringLiteral("qrc:/main.qml"));
     QObject::connect(&engine, &QQmlApplicationEngine::objectCreated,
         &app, [url](QObject *obj, const QUrl &objUrl) {
