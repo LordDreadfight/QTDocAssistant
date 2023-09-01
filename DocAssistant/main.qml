@@ -276,6 +276,7 @@ Window {
                 anchors{
                     horizontalCenter: drawr.horizontalCenter
                     bottomMargin: 2
+                    top: drawrHomePageBtn.bottom
                 }
                 MouseArea{
                     anchors.fill: parent
@@ -309,6 +310,7 @@ Window {
                 anchors{
                     horizontalCenter: drawr.horizontalCenter
                     bottomMargin: 2
+                    top: drawrImportExportPageBtn.bottom
                 }
                 MouseArea{
                     anchors.fill: parent
@@ -341,6 +343,7 @@ Window {
                 anchors{
                     horizontalCenter: drawr.horizontalCenter
                     bottomMargin: 2
+                    top: drawrSettingsPageBtn.bottom
                 }
                 MouseArea{
                     anchors.fill: parent
@@ -373,6 +376,7 @@ Window {
                 anchors{
                     horizontalCenter: drawr.horizontalCenter
                     bottomMargin: 2
+                    top: drawrDebugPageBtn.bottom
                 }
                 MouseArea{
                     anchors.fill: parent
