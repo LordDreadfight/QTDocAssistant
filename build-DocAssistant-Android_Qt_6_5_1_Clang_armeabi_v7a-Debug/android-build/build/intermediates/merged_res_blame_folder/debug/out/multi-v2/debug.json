@@ -19,6 +19,25 @@
                     }
                 },
                 {
+                    "source": "E:\\qtapp\\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\\android-build\\res\\values\\splashscreentheme.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "4",
+                        "endColumns": "12",
+                        "endOffsets": "176"
+                    },
+                    "to": {
+                        "startLines": "34",
+                        "startColumns": "4",
+                        "startOffsets": "1915",
+                        "endLines": "36",
+                        "endColumns": "12",
+                        "endOffsets": "2036"
+                    }
+                },
+                {
                     "source": "E:\\qtapp\\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\\android-build\\res\\values\\libs.xml",
                     "from": {
                         "startLines": "-1,-1,-1,-1,-1,-1,-1",
@@ -207,61 +226,6 @@
             ]
         },
         {
-            "outputFile": "qtproject.docassistant-merged_res-6:/values_values.arsc.flat",
-            "map": [
-                {
-                    "source": "C:\\Qt\\6.5.1\\android_armv7\\src\\android\\java\\res\\values\\strings.xml",
-                    "from": {
-                        "startLines": "-1,-1",
-                        "startColumns": "-1,-1",
-                        "startOffsets": "-1,-1"
-                    },
-                    "to": {
-                        "startLines": "29,32",
-                        "startColumns": "4,4",
-                        "startOffsets": "1462,1769",
-                        "endColumns": "107,97",
-                        "endOffsets": "1565,1862"
-                    }
-                },
-                {
-                    "source": "E:\\qtapp\\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\\android-build\\res\\values\\splashscreentheme.xml",
-                    "from": {
-                        "startLines": "2",
-                        "startColumns": "4",
-                        "startOffsets": "55",
-                        "endLines": "4",
-                        "endColumns": "12",
-                        "endOffsets": "176"
-                    },
-                    "to": {
-                        "startLines": "34",
-                        "startColumns": "4",
-                        "startOffsets": "1915",
-                        "endLines": "36",
-                        "endColumns": "12",
-                        "endOffsets": "2036"
-                    }
-                },
-                {
-                    "source": "E:\\qtapp\\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\\android-build\\res\\values\\libs.xml",
-                    "from": {
-                        "startLines": "-1,-1,-1,-1,-1,-1,-1",
-                        "startColumns": "-1,-1,-1,-1,-1,-1,-1",
-                        "startOffsets": "-1,-1,-1,-1,-1,-1,-1"
-                    },
-                    "to": {
-                        "startLines": "2,5,8,28,30,31,33",
-                        "startColumns": "4,4,4,4,4,4,4",
-                        "startOffsets": "55,109,332,1411,1570,1729,1867",
-                        "endLines": "4,7,27,28,30,31,33",
-                        "endColumns": "12,12,12,50,158,39,47",
-                        "endOffsets": "104,327,1406,1457,1724,1764,1910"
-                    }
-                }
-            ]
-        },
-        {
             "outputFile": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\values-es_values-es.arsc.flat",
             "map": [
                 {
@@ -410,6 +374,22 @@
             ]
         },
         {
+            "outputFile": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\values-port_values-port.arsc.flat",
+            "map": [
+                {
+                    "source": "E:\\qtapp\\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\\android-build\\res\\values-port\\splashscreentheme.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "4",
+                        "endColumns": "12",
+                        "endOffsets": "181"
+                    }
+                }
+            ]
+        },
+        {
             "outputFile": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\values-ro_values-ro.arsc.flat",
             "map": [
                 {
@@ -454,22 +434,6 @@
             ]
         },
         {
-            "outputFile": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\values-port_values-port.arsc.flat",
-            "map": [
-                {
-                    "source": "E:\\qtapp\\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\\android-build\\res\\values-port\\splashscreentheme.xml",
-                    "from": {
-                        "startLines": "2",
-                        "startColumns": "4",
-                        "startOffsets": "55",
-                        "endLines": "4",
-                        "endColumns": "12",
-                        "endOffsets": "181"
-                    }
-                }
-            ]
-        },
-        {
             "outputFile": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\values-ms_values-ms.arsc.flat",
             "map": [
                 {
@@ -492,23 +456,23 @@
             ]
         },
         {
-            "outputFile": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\values-nl_values-nl.arsc.flat",
+            "outputFile": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\values-fa_values-fa.arsc.flat",
             "map": [
                 {
-                    "source": "C:\\Qt\\6.5.1\\android_armv7\\src\\android\\java\\res\\values-nl\\strings.xml",
+                    "source": "C:\\Qt\\6.5.1\\android_armv7\\src\\android\\java\\res\\values-fa\\strings.xml",
                     "from": {
                         "startLines": "2,3",
                         "startColumns": "4,4",
-                        "startOffsets": "57,189",
-                        "endColumns": "130,103",
-                        "endOffsets": "183,288"
+                        "startOffsets": "57,172",
+                        "endColumns": "113,92",
+                        "endOffsets": "166,260"
                     },
                     "to": {
                         "startLines": "2,3",
                         "startColumns": "4,4",
-                        "startOffsets": "55,186",
-                        "endColumns": "130,103",
-                        "endOffsets": "181,285"
+                        "startOffsets": "55,169",
+                        "endColumns": "113,92",
+                        "endOffsets": "164,257"
                     }
                 }
             ]
@@ -536,23 +500,23 @@
             ]
         },
         {
-            "outputFile": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\values-fa_values-fa.arsc.flat",
+            "outputFile": "C:\\Users\\p.lettenbichler\\.gradle\\daemon\\8.0\\qtproject.docassistant-merged_res-6:\\values-nl_values-nl.arsc.flat",
             "map": [
                 {
-                    "source": "C:\\Qt\\6.5.1\\android_armv7\\src\\android\\java\\res\\values-fa\\strings.xml",
+                    "source": "C:\\Qt\\6.5.1\\android_armv7\\src\\android\\java\\res\\values-nl\\strings.xml",
                     "from": {
                         "startLines": "2,3",
                         "startColumns": "4,4",
-                        "startOffsets": "57,172",
-                        "endColumns": "113,92",
-                        "endOffsets": "166,260"
+                        "startOffsets": "57,189",
+                        "endColumns": "130,103",
+                        "endOffsets": "183,288"
                     },
                     "to": {
                         "startLines": "2,3",
                         "startColumns": "4,4",
-                        "startOffsets": "55,169",
-                        "endColumns": "113,92",
-                        "endOffsets": "164,257"
+                        "startOffsets": "55,186",
+                        "endColumns": "130,103",
+                        "endOffsets": "181,285"
                     }
                 }
             ]

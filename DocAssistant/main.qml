@@ -1,8 +1,6 @@
 import QtQuick
-import QtQuick.Window
 import QtQuick.Controls
 import QtMultimedia
-import Qt.labs.platform
 Window {
     width: 540
     height: 1200
@@ -153,6 +151,7 @@ Window {
             onClicked: {
                 cameraPreview_s.visible = true
                 m_camera.start()
+                m_camera.active = true;
             }
         }
     }
@@ -237,169 +236,166 @@ Window {
                 bottom: drawrContainer.bottom
             }
             color: "#464646"
-            Column{
-                anchors.fill: parent
-                Rectangle{
-                    id: drawrHomePageBtn
-                    width: parent.width
-                    height: 50
-                    color: "#323232"
-                    anchors{
-                        horizontalCenter: drawr.horizontalCenter
-                        bottomMargin: 2
-                    }
-                    MouseArea{
-                        anchors.fill: parent
-                        onClicked: {
-                            if(pageLoader.source != "HomePage.qml"){
-                                pageLoader.source = "HomePage.qml"
-                                drawrBtnCloseAnimation.start()
-                                drawrCloseAnimation.start()
-                            }else
-                            {
-                                drawrBtnCloseAnimation.start()
-                                drawrCloseAnimation.start()
-                                console.log("chosen menuButtonPage already open");
-                            }
+            Rectangle{
+                id: drawrHomePageBtn
+                width: drawr.width
+                height: 50
+                color: "#323232"
+                anchors{
+                    horizontalCenter: drawr.horizontalCenter
+                    bottomMargin: 2
+                }
+                MouseArea{
+                    anchors.fill: parent
+                    onClicked: {
+                        if(pageLoader.source != "HomePage.qml"){
+                            pageLoader.source = "HomePage.qml"
+                            drawrBtnCloseAnimation.start()
+                            drawrCloseAnimation.start()
+                        }else
+                        {
+                            drawrBtnCloseAnimation.start()
+                            drawrCloseAnimation.start()
+                            console.log("chosen menuButtonPage already open");
                         }
-                    }
-                    Text{
-                        width: parent.width
-                        anchors.centerIn: parent
-                        color: "#32cd32"
-                        text: "Home"
-                        elide: Text.ElideRight
                     }
                 }
-                Rectangle{
-                    id: drawrImportExportPageBtn
+                Text{
                     width: parent.width
-                    height: 50
-                    color: "#323232"
-                    anchors{
-                        horizontalCenter: drawr.horizontalCenter
-                        bottomMargin: 2
-                    }
-                    MouseArea{
-                        anchors.fill: parent
-                        onClicked: {
-                            if(pageLoader.source != "ImportExportPage.qml"){
-                                pageLoader.source = "ImportExportPage.qml"
-                                drawrBtnCloseAnimation.start()
-                                drawrCloseAnimation.start()
-                            }else
-                            {
-                                drawrBtnCloseAnimation.start()
-                                drawrCloseAnimation.start()
-                                console.log("chosen menuButtonPage already open");
-                            }
+                    anchors.centerIn: parent
+                    color: "#32cd32"
+                    text: "Home"
+                    elide: Text.ElideRight
+                }
+            }
+            Rectangle{
+                id: drawrImportExportPageBtn
+                width: drawr.width
+                height: 50
+                color: "#323232"
+                anchors{
+                    horizontalCenter: drawr.horizontalCenter
+                    bottomMargin: 2
+                }
+                MouseArea{
+                    anchors.fill: parent
+                    onClicked: {
+                        if(pageLoader.source != "ImportExportPage.qml"){
+                            pageLoader.source = "ImportExportPage.qml"
+                            drawrBtnCloseAnimation.start()
+                            drawrCloseAnimation.start()
+                        }else
+                        {
+                            drawrBtnCloseAnimation.start()
+                            drawrCloseAnimation.start()
+                            console.log("chosen menuButtonPage already open");
                         }
                     }
-                    Text{
-                        width: parent.width
-                        anchors.centerIn: parent
-                        color: "#32cd32"
-                        text: "Import/Export"
-                        elide: Text.ElideRight
-                    }
+                }
+                Text{
+                    width: parent.width
+                    anchors.centerIn: parent
+                    color: "#32cd32"
+                    text: "Import/Export"
+                    elide: Text.ElideRight
+                }
 
+            }
+            Rectangle{
+                id: drawrSettingsPageBtn
+                width: drawr.width
+                height: 50
+                color: "#323232"
+                anchors{
+                    horizontalCenter: drawr.horizontalCenter
+                    bottomMargin: 2
                 }
-                Rectangle{
-                    id: drawrSettingsPageBtn
-                    width: parent.width
-                    height: 50
-                    color: "#323232"
-                    anchors{
-                        horizontalCenter: drawr.horizontalCenter
-                        bottomMargin: 2
-                    }
-                    MouseArea{
-                        anchors.fill: parent
-                        onClicked: {
-                            if(pageLoader.source != "SettingsPage.qml"){
-                                pageLoader.source = "SettingsPage.qml"
-                                drawrBtnCloseAnimation.start()
-                                drawrCloseAnimation.start()
-                            }else
-                            {
-                                drawrBtnCloseAnimation.start()
-                                drawrCloseAnimation.start()
-                                console.log("chosen menuButtonPage already open");
-                            }
+                MouseArea{
+                    anchors.fill: parent
+                    onClicked: {
+                        if(pageLoader.source != "SettingsPage.qml"){
+                            pageLoader.source = "SettingsPage.qml"
+                            drawrBtnCloseAnimation.start()
+                            drawrCloseAnimation.start()
+                        }else
+                        {
+                            drawrBtnCloseAnimation.start()
+                            drawrCloseAnimation.start()
+                            console.log("chosen menuButtonPage already open");
                         }
                     }
-                    Text{
-                        width: parent.width
-                        anchors.centerIn: parent
-                        color: "#32cd32"
-                        text: "Settings"
-                        elide: Text.ElideRight
-                    }
                 }
-                Rectangle{
-                    id: drawrAboutPageBtn
+                Text{
                     width: parent.width
-                    height: 50
-                    color: "#323232"
-                    anchors{
-                        horizontalCenter: drawr.horizontalCenter
-                        bottomMargin: 2
-                    }
-                    MouseArea{
-                        anchors.fill: parent
-                        onClicked: {
-                            if(pageLoader.source != "AboutPage.qml"){
-                                pageLoader.source = "AboutPage.qml"
-                                drawrBtnCloseAnimation.start()
-                                drawrCloseAnimation.start()
-                            }else
-                            {
-                                drawrBtnCloseAnimation.start()
-                                drawrCloseAnimation.start()
-                                console.log("chosen menuButtonPage already open");
-                            }
+                    anchors.centerIn: parent
+                    color: "#32cd32"
+                    text: "Settings"
+                    elide: Text.ElideRight
+                }
+            }
+            Rectangle{
+                id: drawrAboutPageBtn
+                width: drawr.width
+                height: 50
+                color: "#323232"
+                anchors{
+                    horizontalCenter: drawr.horizontalCenter
+                    bottomMargin: 2
+                }
+                MouseArea{
+                    anchors.fill: parent
+                    onClicked: {
+                        if(pageLoader.source != "AboutPage.qml"){
+                            pageLoader.source = "AboutPage.qml"
+                            drawrBtnCloseAnimation.start()
+                            drawrCloseAnimation.start()
+                        }else
+                        {
+                            drawrBtnCloseAnimation.start()
+                            drawrCloseAnimation.start()
+                            console.log("chosen menuButtonPage already open");
                         }
                     }
-                    Text{
-                        width: parent.width
-                        anchors.centerIn: parent
-                        color: "#32cd32"
-                        text: "About"
-                        elide: Text.ElideRight
-                    }
                 }
-                Rectangle{
-                    id: drawrDebugPageBtn
+                Text{
                     width: parent.width
-                    height: 50
-                    color: "#323232"
-                    anchors{
-                        horizontalCenter: drawr.horizontalCenter
-                        bottomMargin: 2
-                    }
-                    MouseArea{
-                        anchors.fill: parent
-                        onClicked: {
-                            if(pageLoader.source != "DebugPage.qml"){
-                                pageLoader.source = "DebugPage.qml"
-                                drawrBtnCloseAnimation.start()
-                                drawrCloseAnimation.start()
-                            }
-                            else
-                            {
-                                drawrBtnCloseAnimation.start()
-                                drawrCloseAnimation.start()
-                                console.log("chosen menuButtonPage already open");
-                            }
+                    anchors.centerIn: parent
+                    color: "#32cd32"
+                    text: "About"
+                    elide: Text.ElideRight
+                }
+            }
+            Rectangle{
+                id: drawrDebugPageBtn
+                width: drawr.width
+                height: 50
+                color: "#323232"
+                anchors{
+                    horizontalCenter: drawr.horizontalCenter
+                    bottomMargin: 2
+                }
+                MouseArea{
+                    anchors.fill: parent
+                    onClicked: {
+                        if(pageLoader.source != "DebugPage.qml"){
+                            pageLoader.source = "DebugPage.qml"
+                            drawrBtnCloseAnimation.start()
+                            drawrCloseAnimation.start()
+                        }
+                        else
+                        {
+                            drawrBtnCloseAnimation.start()
+                            drawrCloseAnimation.start()
+                            console.log("chosen menuButtonPage already open");
                         }
                     }
-                    Text{
-                        width: parent.width
-                        anchors.centerIn: parent
-                        color: "#32cd32"
-                        text: "Debug"
-                        elide: Text.ElideRight
-                    }
+                }
+                Text{
+                    width: parent.width
+                    anchors.centerIn: parent
+                    color: "#32cd32"
+                    text: "Debug"
+                    elide: Text.ElideRight
                 }
             }
         }
@@ -408,13 +404,14 @@ Window {
     CaptureSession{
         camera: Camera{
             id: m_camera
+            focusMode: Camera.FocusModeAuto
+
         }
         videoOutput: viewfinder
         imageCapture: ImageCapture{
             id: m_imageCapture
         }
     }
-
     Item{
         id: cameraPreview_s
         visible: false
@@ -446,8 +443,7 @@ Window {
                 onEntered: parent.color="#00ff00"
                 onExited: parent.color="#32cd32"
                 onClicked: {
-                    logSumStuff(m_imageCapture.readyForCapture)
-                    m_imageCapture.captureToFile(StandardPaths.PicturesLocation + "test.jpg")
+                    m_imageCapture.captureToFile()
                 }
             }
         }
@@ -470,6 +466,7 @@ Window {
                 onExited: parent.color="red"
                 onClicked: {
                     cameraPreview_s.visible = false
+                    m_camera.active = false;
                 }
             }
             Rectangle{
