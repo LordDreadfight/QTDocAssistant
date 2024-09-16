@@ -261,10 +261,11 @@ Window {
                     }
                     Text{
                         width: parent.width
-                        anchors.centerIn: parent
+                        x: 10
+                        y: parent.height/4
                         color: "#32cd32"
                         text: "Home"
-                        elide: Text.ElideRight
+                        elide: Text.ElideLeft
                     }
                 }
                 Rectangle{
@@ -289,10 +290,11 @@ Window {
                     }
                     Text{
                         width: parent.width
-                        anchors.centerIn: parent
+                        x: 10
+                        y: parent.height/4
                         color: "#32cd32"
                         text: "Import/Export"
-                        elide: Text.ElideRight
+                        elide: Text.ElideLeft
                     }
                 }
                 Rectangle{
@@ -317,10 +319,11 @@ Window {
                     }
                     Text{
                         width: parent.width
-                        anchors.centerIn: parent
+                        x: 10
+                        y: parent.height/4
                         color: "#32cd32"
                         text: "Settings"
-                        elide: Text.ElideRight
+                        elide: Text.ElideLeft
                     }
                 }
                 Rectangle{
@@ -345,10 +348,11 @@ Window {
                     }
                     Text{
                         width: parent.width
-                        anchors.centerIn: parent
+                        x: 10
+                        y: parent.height/4
                         color: "#32cd32"
                         text: "About"
-                        elide: Text.ElideRight
+                        elide: Text.ElideLeft
                     }
                 }
                 Rectangle{
@@ -374,10 +378,11 @@ Window {
                     }
                     Text{
                         width: parent.width
-                        anchors.centerIn: parent
+                        x: 10
+                        y: parent.height/4
                         color: "#32cd32"
                         text: "Debug"
-                        elide: Text.ElideRight
+                        elide: Text.ElideLeft
                     }
                 }
             }
