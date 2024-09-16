@@ -1,0 +1,26 @@
+{
+    "logs": [
+        {
+            "outputFile": "qtproject.docassistant-mergeDebugResources-3:/values-fa/values-fa.xml",
+            "map": [
+                {
+                    "source": "/home/beta/Qt/6.7.2/android_armv7/src/android/java/res/values-fa/strings.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "57,172",
+                        "endColumns": "113,92",
+                        "endOffsets": "166,260"
+                    },
+                    "to": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,169",
+                        "endColumns": "113,92",
+                        "endOffsets": "164,257"
+                    }
+                }
+            ]
+        }
+    ]
+}

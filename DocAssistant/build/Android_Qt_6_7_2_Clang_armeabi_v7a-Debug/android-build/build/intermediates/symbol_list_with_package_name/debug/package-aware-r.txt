@@ -1,0 +1,19 @@
+qtproject.docassistant
+array bundled_libs
+array load_local_libs
+array qt_libs
+drawable icon
+drawable logo
+drawable logo_land
+drawable logo_port
+drawable splashscreen
+drawable splashscreen_land
+drawable splashscreen_port
+string bundle_local_qt_libs
+string fatal_error_msg
+string static_init_classes
+string system_libs_prefix
+string unsupported_android_version
+string use_local_qt_libs
+style splashScreenTheme
+xml qtprovider_paths

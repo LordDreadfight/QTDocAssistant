@@ -14,21 +14,12 @@ Item {
                 anchors.centerIn: parent
                 color: "green"
             }
-            }
+        }
         Rectangle {
             id: secondPage
             color: "#242424"
             Text {
                 text: qsTr("secondpage")
-                anchors.centerIn: parent
-                color: "green"
-            }
-        }
-        Rectangle {
-            id: thirdPage
-            color: "#242424"
-            Text {
-                text: qsTr("thirdpage")
                 anchors.centerIn: parent
                 color: "green"
             }

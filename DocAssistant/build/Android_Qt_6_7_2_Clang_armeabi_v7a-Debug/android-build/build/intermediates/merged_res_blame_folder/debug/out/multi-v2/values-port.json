@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "qtproject.docassistant-mergeDebugResources-3:/values-port/values-port.xml",
+            "map": [
+                {
+                    "source": "/home/beta/Documents/GitHub/QTDocAssistant/DocAssistant/build/Android_Qt_6_7_2_Clang_armeabi_v7a-Debug/android-build/res/values-port/splashscreentheme.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "4",
+                        "endColumns": "12",
+                        "endOffsets": "181"
+                    }
+                }
+            ]
+        }
+    ]
+}

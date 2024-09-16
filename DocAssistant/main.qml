@@ -7,24 +7,27 @@ Window {
     visible: true
     title: "Scanstuff"
     id: root
-    property int animationDuration: 50
+    property int animationDuration: 100 //specifies how fast the drawr should draw
     Rectangle{
         id: topbar
         color: "#161616"
         anchors.horizontalCenter: parent.horizontalCenter
         anchors.top:  parent.top
         width: parent.width
-        height: parent.height/12
+        height: 80
         Row{
             anchors.fill: parent
-            padding: 10
             spacing: 10
             Rectangle{
                 id:menubutton
                 width: height
-                height: parent.height -20
-                radius: parent.height/6
+                height: 64
+                radius: 16
                 color: "#323232"
+                anchors.leftMargin: 8
+                anchors.topMargin: 8
+                anchors.left: parent.left
+                anchors.top: parent.top
                 MouseArea{
                     anchors.fill: parent
                     onEntered: parent.color="#464646"
@@ -37,24 +40,23 @@ Window {
                             drawrBtnCloseAnimation.start()
                             drawrCloseAnimation.start()
                         }
-
                     }
                 }
                 Rectangle{
                     id:topItemDrawrBtn
-                    width: parent.height -15
+                    width: 40
                     height: 6
                     color: "#242424"
                     radius: 6
                     anchors {
                         horizontalCenter: menubutton.horizontalCenter
-                        topMargin: 10
+                        topMargin: 16
                         top: menubutton.top
                     }
                 }
                 Rectangle{
                     id:midItemDrawrBtn
-                    width: parent.height -15
+                    width: 40
                     height: 6
                     color: "#242424"
                     radius: 6
@@ -62,22 +64,16 @@ Window {
                 }
                 Rectangle{
                     id:botItemDrawrBtn
-                    width: parent.height -15
+                    width: 40
                     height: 6
                     color: "#242424"
                     radius: 6
                     anchors {
                         horizontalCenter: menubutton.horizontalCenter
-                        bottomMargin: 10
+                        bottomMargin: 16
                         bottom: menubutton.bottom
                     }
                 }
-            }
-            Text{
-                text: pageLoader.source
-                anchors.verticalCenter: parent.verticalCenter
-                font.pixelSize: parent.height /2
-                color:  "#32cd32"
             }
         }
     }
@@ -93,8 +89,8 @@ Window {
         height: 60
         radius: 30
         anchors {
-            leftMargin: 10
-            bottomMargin: 10
+            leftMargin: 8
+            bottomMargin: 8
             bottom: parent.bottom
             left: parent.left
         }
@@ -174,7 +170,7 @@ Window {
         PropertyAnimation{
             target: midItemDrawrBtn
             property: "width"
-            from: menubutton.height -15
+            from: 40
             to: 0
             duration: animationDuration
         }
@@ -196,7 +192,7 @@ Window {
         PropertyAnimation{
             target: midItemDrawrBtn
             property: "width"
-            to: menubutton.height -15
+            to: 40
             from: 0
             duration: animationDuration
 
@@ -235,176 +231,158 @@ Window {
                 left: drawrContainer.left
                 bottom: drawrContainer.bottom
             }
+            MouseArea{
+                anchors.fill: parent
+                id: grabpushaction
+                // this should only make the items below the drawr readonly by capturing ther click action and doing nothing with it. dirty, but practical
+            }
             color: "#464646"
-            Rectangle{
-                id: drawrHomePageBtn
-                width: drawr.width
-                height: 50
-                color: "#323232"
-                anchors{
-                    horizontalCenter: drawr.horizontalCenter
-                    bottomMargin: 2
-                }
-                MouseArea{
-                    anchors.fill: parent
-                    onClicked: {
-                        if(pageLoader.source != "HomePage.qml"){
-                            pageLoader.source = "HomePage.qml"
-                            drawrBtnCloseAnimation.start()
-                            drawrCloseAnimation.start()
-                        }else
-                        {
-                            drawrBtnCloseAnimation.start()
-                            drawrCloseAnimation.start()
-                            console.log("chosen menuButtonPage already open");
+            Column{
+                spacing: 1
+                Rectangle{
+                    id: drawrHomePageBtn
+                    width: drawr.width
+                    height: 40
+                    color: "#323232"
+                    MouseArea{
+                        anchors.fill: parent
+                        onClicked: {
+                            if(pageLoader.source != "HomePage.qml"){
+                                pageLoader.source = "HomePage.qml"
+                                drawrBtnCloseAnimation.start()
+                                drawrCloseAnimation.start()
+                            }else
+                            {
+                                drawrBtnCloseAnimation.start()
+                                drawrCloseAnimation.start()
+                                console.log("chosen menuButtonPage already open");
+                            }
                         }
                     }
-                }
-                Text{
-                    width: parent.width
-                    anchors.centerIn: parent
-                    color: "#32cd32"
-                    text: "Home"
-                    elide: Text.ElideRight
-                }
-            }
-            Rectangle{
-                id: drawrImportExportPageBtn
-                width: drawr.width
-                height: 50
-                color: "#323232"
-                anchors{
-                    horizontalCenter: drawr.horizontalCenter
-                    bottomMargin: 2
-                    top: drawrHomePageBtn.bottom
-                }
-                MouseArea{
-                    anchors.fill: parent
-                    onClicked: {
-                        if(pageLoader.source != "ImportExportPage.qml"){
-                            pageLoader.source = "ImportExportPage.qml"
-                            drawrBtnCloseAnimation.start()
-                            drawrCloseAnimation.start()
-                        }else
-                        {
-                            drawrBtnCloseAnimation.start()
-                            drawrCloseAnimation.start()
-                            console.log("chosen menuButtonPage already open");
-                        }
+                    Text{
+                        width: parent.width
+                        anchors.centerIn: parent
+                        color: "#32cd32"
+                        text: "Home"
+                        elide: Text.ElideRight
                     }
                 }
-                Text{
-                    width: parent.width
-                    anchors.centerIn: parent
-                    color: "#32cd32"
-                    text: "Import/Export"
-                    elide: Text.ElideRight
-                }
-
-            }
-            Rectangle{
-                id: drawrSettingsPageBtn
-                width: drawr.width
-                height: 50
-                color: "#323232"
-                anchors{
-                    horizontalCenter: drawr.horizontalCenter
-                    bottomMargin: 2
-                    top: drawrImportExportPageBtn.bottom
-                }
-                MouseArea{
-                    anchors.fill: parent
-                    onClicked: {
-                        if(pageLoader.source != "SettingsPage.qml"){
-                            pageLoader.source = "SettingsPage.qml"
-                            drawrBtnCloseAnimation.start()
-                            drawrCloseAnimation.start()
-                        }else
-                        {
-                            drawrBtnCloseAnimation.start()
-                            drawrCloseAnimation.start()
-                            console.log("chosen menuButtonPage already open");
+                Rectangle{
+                    id: drawrImportExportPageBtn
+                    width: drawr.width
+                    height: 40
+                    color: "#323232"
+                    MouseArea{
+                        anchors.fill: parent
+                        onClicked: {
+                            if(pageLoader.source != "ImportExportPage.qml"){
+                                pageLoader.source = "ImportExportPage.qml"
+                                drawrBtnCloseAnimation.start()
+                                drawrCloseAnimation.start()
+                            }else
+                            {
+                                drawrBtnCloseAnimation.start()
+                                drawrCloseAnimation.start()
+                                console.log("chosen menuButtonPage already open");
+                            }
                         }
                     }
-                }
-                Text{
-                    width: parent.width
-                    anchors.centerIn: parent
-                    color: "#32cd32"
-                    text: "Settings"
-                    elide: Text.ElideRight
-                }
-            }
-            Rectangle{
-                id: drawrAboutPageBtn
-                width: drawr.width
-                height: 50
-                color: "#323232"
-                anchors{
-                    horizontalCenter: drawr.horizontalCenter
-                    bottomMargin: 2
-                    top: drawrSettingsPageBtn.bottom
-                }
-                MouseArea{
-                    anchors.fill: parent
-                    onClicked: {
-                        if(pageLoader.source != "AboutPage.qml"){
-                            pageLoader.source = "AboutPage.qml"
-                            drawrBtnCloseAnimation.start()
-                            drawrCloseAnimation.start()
-                        }else
-                        {
-                            drawrBtnCloseAnimation.start()
-                            drawrCloseAnimation.start()
-                            console.log("chosen menuButtonPage already open");
-                        }
+                    Text{
+                        width: parent.width
+                        anchors.centerIn: parent
+                        color: "#32cd32"
+                        text: "Import/Export"
+                        elide: Text.ElideRight
                     }
                 }
-                Text{
-                    width: parent.width
-                    anchors.centerIn: parent
-                    color: "#32cd32"
-                    text: "About"
-                    elide: Text.ElideRight
-                }
-            }
-            Rectangle{
-                id: drawrDebugPageBtn
-                width: drawr.width
-                height: 50
-                color: "#323232"
-                anchors{
-                    horizontalCenter: drawr.horizontalCenter
-                    bottomMargin: 2
-                    top: drawrDebugPageBtn.bottom
-                }
-                MouseArea{
-                    anchors.fill: parent
-                    onClicked: {
-                        if(pageLoader.source != "DebugPage.qml"){
-                            pageLoader.source = "DebugPage.qml"
-                            drawrBtnCloseAnimation.start()
-                            drawrCloseAnimation.start()
-                        }
-                        else
-                        {
-                            drawrBtnCloseAnimation.start()
-                            drawrCloseAnimation.start()
-                            console.log("chosen menuButtonPage already open");
+                Rectangle{
+                    id: drawrSettingsPageBtn
+                    width: drawr.width
+                    height: 40
+                    color: "#323232"
+                    MouseArea{
+                        anchors.fill: parent
+                        onClicked: {
+                            if(pageLoader.source != "SettingsPage.qml"){
+                                pageLoader.source = "SettingsPage.qml"
+                                drawrBtnCloseAnimation.start()
+                                drawrCloseAnimation.start()
+                            }else
+                            {
+                                drawrBtnCloseAnimation.start()
+                                drawrCloseAnimation.start()
+                                console.log("chosen menuButtonPage already open");
+                            }
                         }
                     }
+                    Text{
+                        width: parent.width
+                        anchors.centerIn: parent
+                        color: "#32cd32"
+                        text: "Settings"
+                        elide: Text.ElideRight
+                    }
                 }
-                Text{
-                    width: parent.width
-                    anchors.centerIn: parent
-                    color: "#32cd32"
-                    text: "Debug"
-                    elide: Text.ElideRight
+                Rectangle{
+                    id: drawrAboutPageBtn
+                    width: drawr.width
+                    height: 40
+                    color: "#323232"
+                    MouseArea{
+                        anchors.fill: parent
+                        onClicked: {
+                            if(pageLoader.source != "AboutPage.qml"){
+                                pageLoader.source = "AboutPage.qml"
+                                drawrBtnCloseAnimation.start()
+                                drawrCloseAnimation.start()
+                            }else
+                            {
+                                drawrBtnCloseAnimation.start()
+                                drawrCloseAnimation.start()
+                                console.log("chosen menuButtonPage already open");
+                            }
+                        }
+                    }
+                    Text{
+                        width: parent.width
+                        anchors.centerIn: parent
+                        color: "#32cd32"
+                        text: "About"
+                        elide: Text.ElideRight
+                    }
+                }
+                Rectangle{
+                    id: drawrDebugPageBtn
+                    width: drawr.width
+                    height: 40
+                    color: "#323232"
+                    MouseArea{
+                        anchors.fill: parent
+                        onClicked: {
+                            if(pageLoader.source != "DebugPage.qml"){
+                                pageLoader.source = "DebugPage.qml"
+                                drawrBtnCloseAnimation.start()
+                                drawrCloseAnimation.start()
+                            }
+                            else
+                            {
+                                drawrBtnCloseAnimation.start()
+                                drawrCloseAnimation.start()
+                                console.log("chosen menuButtonPage already open");
+                            }
+                        }
+                    }
+                    Text{
+                        width: parent.width
+                        anchors.centerIn: parent
+                        color: "#32cd32"
+                        text: "Debug"
+                        elide: Text.ElideRight
+                    }
                 }
             }
         }
     }
-
     CaptureSession{
         camera: Camera{
             id: m_camera

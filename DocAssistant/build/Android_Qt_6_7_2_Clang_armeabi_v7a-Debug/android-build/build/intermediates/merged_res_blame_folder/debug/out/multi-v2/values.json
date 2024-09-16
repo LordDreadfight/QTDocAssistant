@@ -1,0 +1,64 @@
+{
+    "logs": [
+        {
+            "outputFile": "qtproject.docassistant-mergeDebugResources-3:/values/values.xml",
+            "map": [
+                {
+                    "source": "/home/beta/Documents/GitHub/QTDocAssistant/DocAssistant/build/Android_Qt_6_7_2_Clang_armeabi_v7a-Debug/android-build/res/values/libs.xml",
+                    "from": {
+                        "startLines": "4,44,8,50,48,51,49",
+                        "startColumns": "4,4,4,4,4,4,4",
+                        "startOffsets": "148,2320,203,2769,2562,2820,2721",
+                        "endLines": "6,46,42,50,48,51,49",
+                        "endColumns": "12,12,12,50,158,47,47",
+                        "endOffsets": "197,2556,2314,2815,2716,2863,2764"
+                    },
+                    "to": {
+                        "startLines": "2,5,8,43,45,46,48",
+                        "startColumns": "4,4,4,4,4,4,4",
+                        "startOffsets": "55,109,350,2466,2625,2784,2922",
+                        "endLines": "4,7,42,43,45,46,48",
+                        "endColumns": "12,12,12,50,158,39,47",
+                        "endOffsets": "104,345,2461,2512,2779,2819,2965"
+                    }
+                },
+                {
+                    "source": "/home/beta/Qt/6.7.2/android_armv7/src/android/java/res/values/strings.xml",
+                    "from": {
+                        "startLines": "3,4",
+                        "startColumns": "4,4",
+                        "startOffsets": "88,197",
+                        "endColumns": "107,97",
+                        "endOffsets": "191,290"
+                    },
+                    "to": {
+                        "startLines": "44,47",
+                        "startColumns": "4,4",
+                        "startOffsets": "2517,2824",
+                        "endColumns": "107,97",
+                        "endOffsets": "2620,2917"
+                    }
+                },
+                {
+                    "source": "/home/beta/Documents/GitHub/QTDocAssistant/DocAssistant/build/Android_Qt_6_7_2_Clang_armeabi_v7a-Debug/android-build/res/values/splashscreentheme.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "4",
+                        "endColumns": "12",
+                        "endOffsets": "176"
+                    },
+                    "to": {
+                        "startLines": "49",
+                        "startColumns": "4",
+                        "startOffsets": "2970",
+                        "endLines": "51",
+                        "endColumns": "12",
+                        "endOffsets": "3091"
+                    }
+                }
+            ]
+        }
+    ]
+}
