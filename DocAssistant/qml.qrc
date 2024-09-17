@@ -9,6 +9,5 @@
         <file>CustomCheckBox.qml</file>
         <file>CustomTextField.qml</file>
         <file>ImportExportPage.qml</file>
-        <file>CameraPage.qml</file>
     </qresource>
 </RCC>

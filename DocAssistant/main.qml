@@ -17,17 +17,14 @@ Window {
         height: 80
         Row{
             anchors.fill: parent
-            spacing: 10
+            spacing: 8
+            padding: 8
             Rectangle{
                 id:menubutton
                 width: height
                 height: 64
                 radius: 16
                 color: "#323232"
-                anchors.leftMargin: 8
-                anchors.topMargin: 8
-                anchors.left: parent.left
-                anchors.top: parent.top
                 MouseArea{
                     anchors.fill: parent
                     onEntered: parent.color="#464646"
@@ -74,6 +71,13 @@ Window {
                         bottom: menubutton.bottom
                     }
                 }
+            }
+            Text {
+                id: title
+                text: currentPageTitle()
+                font.pointSize: 28
+                color: "#32cd32"
+                anchors.verticalCenter: parent.verticalCenter
             }
         }
     }
@@ -157,8 +161,22 @@ Window {
         }else{
             console.log("Stuff logged:" + megastring);
         }
-
     }
+    function currentPageTitle(){
+        var loader = pageLoader.source
+        if(loader == "HomePage.qml"){
+            return "Home";
+        }else if(loader == "DebugPage.qml"){
+            return "Debug";
+        }else if(loader == "SettingsPage.qml"){
+            return "Settings";
+        }else if(loader == "ImportExportPage.qml"){
+            return "Import/Export";
+        }else if(loader == "AboutPage.qml"){
+            return "About";
+        }
+    }
+
     ParallelAnimation{
         id: drawrBtnOpenAnimation
         RotationAnimation{
@@ -430,7 +448,7 @@ Window {
                 onEntered: parent.color="#00ff00"
                 onExited: parent.color="#32cd32"
                 onClicked: {
-                    m_imageCapture.captureToFile()
+                    m_imageCapture.captureToFile("Internal shared Storage/Pictures/DocAssistant")
                 }
             }
         }

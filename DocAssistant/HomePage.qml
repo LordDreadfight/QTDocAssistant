@@ -8,7 +8,7 @@ Item {
         anchors.fill: parent
         Rectangle {
             id: firstPage
-            color: "#242424"
+            color: "#000"
             Text {
                 text: qsTr("firstpage")
                 anchors.centerIn: parent
@@ -17,7 +17,7 @@ Item {
         }
         Rectangle {
             id: secondPage
-            color: "#242424"
+            color: "#000"
             Text {
                 text: qsTr("secondpage")
                 anchors.centerIn: parent
@@ -27,9 +27,23 @@ Item {
     }
     PageIndicator {
         id: indicator
+        interactive: true
         count: view.count
         currentIndex: view.currentIndex
         anchors.bottom: view.bottom
         anchors.horizontalCenter: parent.horizontalCenter
+        delegate: Rectangle {
+            implicitWidth: 8
+            implicitHeight: 8
+            radius: width / 2
+            color: "#32cd32"
+            opacity: index === indicator.currentIndex ? 0.95 : pressed ? 0.7 : 0.4
+            required property int index
+            Behavior on opacity {
+                OpacityAnimator {
+                    duration: 100
+                }
+            }
+        }
     }
 }

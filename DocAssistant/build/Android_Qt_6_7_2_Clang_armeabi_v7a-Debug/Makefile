@@ -1129,7 +1129,6 @@ qrc_qml.cpp: ../../qml.qrc \
 		/home/beta/Qt/6.7.2/gcc_64/libexec/rcc \
 		../../CustomTextField.qml \
 		../../CustomCheckBox.qml \
-		../../CameraPage.qml \
 		../../CustomComboBox.qml \
 		../../HomePage.qml \
 		../../ImportExportPage.qml \

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE QtCreatorProject>
-<!-- Written by QtCreator 14.0.1, 2024-09-16T21:59:06. -->
+<!-- Written by QtCreator 14.0.1, 2024-09-18T00:32:38. -->
 <qtcreator>
  <data>
   <variable>EnvironmentId</variable>
@@ -472,7 +472,6 @@
     <value type="bool" key="RunConfiguration.UseCppDebuggerAuto">true</value>
     <value type="bool" key="RunConfiguration.UseLibrarySearchPath">true</value>
     <value type="bool" key="RunConfiguration.UseQmlDebuggerAuto">true</value>
-    <value type="QString" key="RunConfiguration.WorkingDirectory.default">/home/beta/Documents/GitHub/QTDocAssistant/DocAssistant/build/Desktop_Qt_6_7_2-Debug</value>
    </valuemap>
    <value type="qlonglong" key="ProjectExplorer.Target.RunConfigurationCount">1</value>
   </valuemap>
