@@ -3,20 +3,40 @@ import QtQuick.Controls
 
 Item {
     SwipeView {
+        height: 1120; width: 540
         id: view
         currentIndex: 0
         anchors.fill: parent
         Rectangle {
-            id: firstPage
-            color: "#000"
-            Text {
-                text: qsTr("firstpage")
-                anchors.centerIn: parent
-                color: "green"
+            id: listViewPage
+            color: "#363636"
+            Component{
+                id: listViewModel
+                Item{
+                    width: parent.width; height: 56
+                    Rectangle{
+                        color: index % 2 == 0 ? "#363636" : "#424242"
+                        anchors.fill: parent
+                    }
+                    Column{
+                        padding: 8
+                        Text{text: "Filename: " + Name; color: "#32cd32"; width: 300}
+                        Text{text: "Filesize: " + Filesize; color: "#32cd32"; width: 300}
+                    }
+                }
+            }
+
+            ListView{
+                width: parent.width
+                height: parent.height
+                orientation: ListView.Vertical
+                verticalLayoutDirection: ListView.TopToBottom
+                model: testmodel
+                delegate: listViewModel
             }
         }
         Rectangle {
-            id: secondPage
+            id: detailedPage
             color: "#000"
             Text {
                 text: qsTr("secondpage")
@@ -45,5 +65,119 @@ Item {
                 }
             }
         }
+    }
+    ListModel{
+        id: testmodel
+        ListElement{
+            Name: "Screenshot from 2024-09-08 17-59-53.png"
+            Filesize: "2.3 MB"
+            ID: "1"
+        }
+        ListElement{
+            Name: "Screenshot from 2024-09-08 17-59-53.png"
+            Filesize: "2.3 MB"
+            ID: "1"
+        }
+        ListElement{
+            Name: "Screenshot from 2024-09-08 17-59-53.png"
+            Filesize: "2.3 MB"
+            ID: "1"
+        }
+        ListElement{
+            Name: "Screenshot from 2024-09-08 17-59-53.png"
+            Filesize: "2.3 MB"
+            ID: "1"
+        }
+        ListElement{
+            Name: "Screenshot from 2024-09-08 17-59-53.png"
+            Filesize: "2.3 MB"
+            ID: "1"
+        }
+        ListElement{
+            Name: "Screenshot from 2024-09-08 17-59-53.png"
+            Filesize: "2.3 MB"
+            ID: "1"
+        }
+        ListElement{
+            Name: "Screenshot from 2024-09-08 17-59-53.png"
+            Filesize: "2.3 MB"
+            ID: "1"
+        }
+        ListElement{
+            Name: "Screenshot from 2024-09-08 17-59-53.png"
+            Filesize: "2.3 MB"
+            ID: "1"
+        }
+        ListElement{
+            Name: "Screenshot from 2024-09-08 17-59-53.png"
+            Filesize: "2.3 MB"
+            ID: "1"
+        }
+        ListElement{
+            Name: "Screenshot from 2024-09-08 17-59-53.png"
+            Filesize: "2.3 MB"
+            ID: "1"
+        }
+        ListElement{
+            Name: "Screenshot from 2024-09-08 17-59-53.png"
+            Filesize: "2.3 MB"
+            ID: "1"
+        }
+        ListElement{
+            Name: "Screenshot from 2024-09-08 17-59-53.png"
+            Filesize: "2.3 MB"
+            ID: "1"
+        }
+        ListElement{
+            Name: "Screenshot from 2024-09-08 17-59-53.png"
+            Filesize: "2.3 MB"
+            ID: "1"
+        }
+        ListElement{
+            Name: "Screenshot from 2024-09-08 17-59-53.png"
+            Filesize: "2.3 MB"
+            ID: "1"
+        }
+        ListElement{
+            Name: "Screenshot from 2024-09-08 17-59-53.png"
+            Filesize: "2.3 MB"
+            ID: "1"
+        }
+        ListElement{
+            Name: "Screenshot from 2024-09-08 17-59-53.png"
+            Filesize: "2.3 MB"
+            ID: "1"
+        }
+        ListElement{
+            Name: "Screenshot from 2024-09-08 17-59-53.png"
+            Filesize: "2.3 MB"
+            ID: "1"
+        }
+        ListElement{
+            Name: "Screenshot from 2024-09-08 17-59-53.png"
+            Filesize: "2.3 MB"
+            ID: "1"
+        }
+        ListElement{
+            Name: "Screenshot from 2024-09-08 17-59-53.png"
+            Filesize: "2.3 MB"
+            ID: "1"
+        }
+        ListElement{
+            Name: "Screenshot from 2024-09-08 17-59-53.png"
+            Filesize: "2.3 MB"
+            ID: "1"
+        }
+        ListElement{
+            Name: "Screenshot from 2024-09-08 17-59-53.png"
+            Filesize: "2.3 MB"
+            ID: "1"
+        }
+        ListElement{
+            Name: "Screenshot from 2024-09-08 17-59-53.png"
+            Filesize: "2.3 MB"
+            ID: "1"
+        }
+
     }
 }

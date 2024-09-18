@@ -14,10 +14,10 @@ EQ            = =
 
 CC            = /home/beta/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/linux-x86_64/bin/clang
 CXX           = /home/beta/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++
-DEFINES       = -DQT_QML_DEBUG -DQT_QUICK_LIB -DQT_OPENGL_LIB -DQT_MULTIMEDIAWIDGETS_LIB -DQT_MULTIMEDIA_LIB -DQT_WIDGETS_LIB -DQT_GUI_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QMLINTEGRATION_LIB -DQT_NETWORK_LIB -DQT_CORE_LIB
+DEFINES       = -DQT_QML_DEBUG -DQT_QUICK_LIB -DQT_OPENGL_LIB -DQT_MULTIMEDIAWIDGETS_LIB -DQT_MULTIMEDIA_LIB -DQT_WIDGETS_LIB -DQT_GUI_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QMLINTEGRATION_LIB -DQT_NETWORK_LIB -DQT_SQL_LIB -DQT_CORE_LIB
 CFLAGS        = -target armv7a-linux-androideabi23 -fno-limit-debug-info -fPIC -fstack-protector-strong -DANDROID -g -marm -O0 -Wall -W -D_REENTRANT $(DEFINES)
 CXXFLAGS      = -target armv7a-linux-androideabi23 -fno-limit-debug-info -fPIC -fstack-protector-strong -DANDROID -g -marm -O0 -Wall -W -D_REENTRANT $(DEFINES)
-INCPATH       = -I../../../DocAssistant -I. -I/home/beta/Qt/6.7.2/android_armv7/include -I/home/beta/Qt/6.7.2/android_armv7/include/QtQuick -I/home/beta/Qt/6.7.2/android_armv7/include/QtOpenGL -I/home/beta/Qt/6.7.2/android_armv7/include/QtMultimediaWidgets -I/home/beta/Qt/6.7.2/android_armv7/include/QtMultimedia -I/home/beta/Qt/6.7.2/android_armv7/include/QtWidgets -I/home/beta/Qt/6.7.2/android_armv7/include/QtGui -I/home/beta/Qt/6.7.2/android_armv7/include/QtQmlModels -I/home/beta/Qt/6.7.2/android_armv7/include/QtQml -I/home/beta/Qt/6.7.2/android_armv7/include/QtQmlIntegration -I/home/beta/Qt/6.7.2/android_armv7/include/QtNetwork -I/home/beta/Qt/6.7.2/android_armv7/include/QtCore -I. -I/home/beta/Qt/6.7.2/android_armv7/mkspecs/android-clang
+INCPATH       = -I../../../DocAssistant -I. -I/home/beta/Qt/6.7.2/android_armv7/include -I/home/beta/Qt/6.7.2/android_armv7/include/QtQuick -I/home/beta/Qt/6.7.2/android_armv7/include/QtOpenGL -I/home/beta/Qt/6.7.2/android_armv7/include/QtMultimediaWidgets -I/home/beta/Qt/6.7.2/android_armv7/include/QtMultimedia -I/home/beta/Qt/6.7.2/android_armv7/include/QtWidgets -I/home/beta/Qt/6.7.2/android_armv7/include/QtGui -I/home/beta/Qt/6.7.2/android_armv7/include/QtQmlModels -I/home/beta/Qt/6.7.2/android_armv7/include/QtQml -I/home/beta/Qt/6.7.2/android_armv7/include/QtQmlIntegration -I/home/beta/Qt/6.7.2/android_armv7/include/QtNetwork -I/home/beta/Qt/6.7.2/android_armv7/include/QtSql -I/home/beta/Qt/6.7.2/android_armv7/include/QtCore -I. -I/home/beta/Qt/6.7.2/android_armv7/mkspecs/android-clang
 QMAKE         = /home/beta/Qt/6.7.2/gcc_64/bin/qmake6
 DEL_FILE      = rm -f
 CHK_DIR_EXISTS= test -d
@@ -40,7 +40,7 @@ DISTNAME      = libDocAssistant_armeabi-v7a.so1.0.0
 DISTDIR = /home/beta/Documents/GitHub/QTDocAssistant/DocAssistant/build/Android_Qt_6_7_2_Clang_armeabi_v7a-Debug/.tmp/libDocAssistant_armeabi-v7a.so1.0.0
 LINK          = /home/beta/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ -target armv7a-linux-androideabi23 -fno-limit-debug-info -Wl,--exclude-libs,libunwind.a
 LFLAGS        = -Wl,-soname,libDocAssistant_armeabi-v7a.so -Wl,-rpath-link=/home/beta/Qt/6.7.2/android_armv7/lib -Wl,--build-id=sha1 -Wl,--no-undefined -Wl,-z,noexecstack -shared
-LIBS          = $(SUBLIBS) /home/beta/Qt/6.7.2/android_armv7/lib/libQt6Quick_armeabi-v7a.so /home/beta/Qt/6.7.2/android_armv7/lib/libQt6OpenGL_armeabi-v7a.so /home/beta/Qt/6.7.2/android_armv7/lib/libQt6MultimediaWidgets_armeabi-v7a.so /home/beta/Qt/6.7.2/android_armv7/lib/libQt6Multimedia_armeabi-v7a.so /home/beta/Qt/6.7.2/android_armv7/lib/libQt6Widgets_armeabi-v7a.so /home/beta/Qt/6.7.2/android_armv7/lib/libQt6Gui_armeabi-v7a.so -lEGL /home/beta/Qt/6.7.2/android_armv7/lib/libQt6QmlModels_armeabi-v7a.so /home/beta/Qt/6.7.2/android_armv7/lib/libQt6Qml_armeabi-v7a.so /home/beta/Qt/6.7.2/android_armv7/lib/libQt6QmlBuiltins_armeabi-v7a.a /home/beta/Qt/6.7.2/android_armv7/lib/libQt6Network_armeabi-v7a.so /home/beta/Qt/6.7.2/android_armv7/lib/libQt6Core_armeabi-v7a.so -llog -pthread -lGLESv2   -llog -lz -lm -ldl -lc
+LIBS          = $(SUBLIBS) /home/beta/Qt/6.7.2/android_armv7/lib/libQt6Quick_armeabi-v7a.so /home/beta/Qt/6.7.2/android_armv7/lib/libQt6OpenGL_armeabi-v7a.so /home/beta/Qt/6.7.2/android_armv7/lib/libQt6MultimediaWidgets_armeabi-v7a.so /home/beta/Qt/6.7.2/android_armv7/lib/libQt6Multimedia_armeabi-v7a.so /home/beta/Qt/6.7.2/android_armv7/lib/libQt6Widgets_armeabi-v7a.so /home/beta/Qt/6.7.2/android_armv7/lib/libQt6Gui_armeabi-v7a.so -lEGL /home/beta/Qt/6.7.2/android_armv7/lib/libQt6QmlModels_armeabi-v7a.so /home/beta/Qt/6.7.2/android_armv7/lib/libQt6Qml_armeabi-v7a.so /home/beta/Qt/6.7.2/android_armv7/lib/libQt6QmlBuiltins_armeabi-v7a.a /home/beta/Qt/6.7.2/android_armv7/lib/libQt6Network_armeabi-v7a.so /home/beta/Qt/6.7.2/android_armv7/lib/libQt6Sql_armeabi-v7a.so /home/beta/Qt/6.7.2/android_armv7/lib/libQt6Core_armeabi-v7a.so -llog -pthread -lGLESv2   -llog -lz -lm -ldl -lc
 AR            = /home/beta/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-ar cqs
 RANLIB        = 
 SED           = sed
@@ -733,6 +733,7 @@ Makefile: ../../DocAssistant.pro /home/beta/Qt/6.7.2/android_armv7/mkspecs/andro
 		/home/beta/Qt/6.7.2/android_armv7/lib/libQt6QmlModels_armeabi-v7a.prl \
 		/home/beta/Qt/6.7.2/android_armv7/lib/libQt6Qml_armeabi-v7a.prl \
 		/home/beta/Qt/6.7.2/android_armv7/lib/libQt6Network_armeabi-v7a.prl \
+		/home/beta/Qt/6.7.2/android_armv7/lib/libQt6Sql_armeabi-v7a.prl \
 		/home/beta/Qt/6.7.2/android_armv7/lib/libQt6Core_armeabi-v7a.prl
 	$(QMAKE) -o Makefile ../../DocAssistant.pro -qtconf /home/beta/Qt/6.7.2/android_armv7/bin/target_qt.conf -spec android-clang CONFIG+=debug CONFIG+=qml_debug
 /home/beta/Qt/6.7.2/android_armv7/mkspecs/features/spec_pre.prf:
@@ -1071,6 +1072,7 @@ Makefile: ../../DocAssistant.pro /home/beta/Qt/6.7.2/android_armv7/mkspecs/andro
 /home/beta/Qt/6.7.2/android_armv7/lib/libQt6QmlModels_armeabi-v7a.prl:
 /home/beta/Qt/6.7.2/android_armv7/lib/libQt6Qml_armeabi-v7a.prl:
 /home/beta/Qt/6.7.2/android_armv7/lib/libQt6Network_armeabi-v7a.prl:
+/home/beta/Qt/6.7.2/android_armv7/lib/libQt6Sql_armeabi-v7a.prl:
 /home/beta/Qt/6.7.2/android_armv7/lib/libQt6Core_armeabi-v7a.prl:
 qmake: FORCE
 	@$(QMAKE) -o Makefile ../../DocAssistant.pro -qtconf /home/beta/Qt/6.7.2/android_armv7/bin/target_qt.conf -spec android-clang CONFIG+=debug CONFIG+=qml_debug
@@ -1250,7 +1252,7 @@ moc_consolehandler.cpp: ../../consolehandler.h \
 		/home/beta/Qt/6.7.2/android_armv7/include/QtCore/qbindingstorage.h \
 		moc_predefs.h \
 		/home/beta/Qt/6.7.2/gcc_64/libexec/moc
-	/home/beta/Qt/6.7.2/gcc_64/libexec/moc $(DEFINES) --include /home/beta/Documents/GitHub/QTDocAssistant/DocAssistant/build/Android_Qt_6_7_2_Clang_armeabi_v7a-Debug/moc_predefs.h -I/home/beta/Qt/6.7.2/android_armv7/mkspecs/android-clang -I/home/beta/Documents/GitHub/QTDocAssistant/DocAssistant -I/home/beta/Qt/6.7.2/android_armv7/include -I/home/beta/Qt/6.7.2/android_armv7/include/QtQuick -I/home/beta/Qt/6.7.2/android_armv7/include/QtOpenGL -I/home/beta/Qt/6.7.2/android_armv7/include/QtMultimediaWidgets -I/home/beta/Qt/6.7.2/android_armv7/include/QtMultimedia -I/home/beta/Qt/6.7.2/android_armv7/include/QtWidgets -I/home/beta/Qt/6.7.2/android_armv7/include/QtGui -I/home/beta/Qt/6.7.2/android_armv7/include/QtQmlModels -I/home/beta/Qt/6.7.2/android_armv7/include/QtQml -I/home/beta/Qt/6.7.2/android_armv7/include/QtQmlIntegration -I/home/beta/Qt/6.7.2/android_armv7/include/QtNetwork -I/home/beta/Qt/6.7.2/android_armv7/include/QtCore -I. -I/usr/include/c++/13 -I/usr/include/x86_64-linux-gnu/c++/13 -I/usr/include/c++/13/backward -I/home/beta/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/18/include -I/usr/local/include -I/usr/include/x86_64-linux-gnu -I/usr/include ../../consolehandler.h -o moc_consolehandler.cpp
+	/home/beta/Qt/6.7.2/gcc_64/libexec/moc $(DEFINES) --include /home/beta/Documents/GitHub/QTDocAssistant/DocAssistant/build/Android_Qt_6_7_2_Clang_armeabi_v7a-Debug/moc_predefs.h -I/home/beta/Qt/6.7.2/android_armv7/mkspecs/android-clang -I/home/beta/Documents/GitHub/QTDocAssistant/DocAssistant -I/home/beta/Qt/6.7.2/android_armv7/include -I/home/beta/Qt/6.7.2/android_armv7/include/QtQuick -I/home/beta/Qt/6.7.2/android_armv7/include/QtOpenGL -I/home/beta/Qt/6.7.2/android_armv7/include/QtMultimediaWidgets -I/home/beta/Qt/6.7.2/android_armv7/include/QtMultimedia -I/home/beta/Qt/6.7.2/android_armv7/include/QtWidgets -I/home/beta/Qt/6.7.2/android_armv7/include/QtGui -I/home/beta/Qt/6.7.2/android_armv7/include/QtQmlModels -I/home/beta/Qt/6.7.2/android_armv7/include/QtQml -I/home/beta/Qt/6.7.2/android_armv7/include/QtQmlIntegration -I/home/beta/Qt/6.7.2/android_armv7/include/QtNetwork -I/home/beta/Qt/6.7.2/android_armv7/include/QtSql -I/home/beta/Qt/6.7.2/android_armv7/include/QtCore -I. -I/usr/include/c++/13 -I/usr/include/x86_64-linux-gnu/c++/13 -I/usr/include/c++/13/backward -I/home/beta/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/18/include -I/usr/local/include -I/usr/include/x86_64-linux-gnu -I/usr/include ../../consolehandler.h -o moc_consolehandler.cpp
 
 compiler_moc_objc_header_make_all:
 compiler_moc_objc_header_clean:
