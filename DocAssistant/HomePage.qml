@@ -3,6 +3,7 @@ import QtQuick.Controls
 
 Item {
     SwipeView {
+        clip: true
         height: 1120; width: 540
         id: view
         currentIndex: 0
@@ -13,19 +14,19 @@ Item {
             Component{
                 id: listViewModel
                 Item{
-                    width: parent.width; height: 56
+                    width: 540 ;height: 56
                     Rectangle{
                         color: index % 2 == 0 ? "#363636" : "#424242"
                         anchors.fill: parent
                     }
                     Column{
                         padding: 8
-                        Text{text: "Filename: " + Name; color: "#32cd32"; width: 300}
-                        Text{text: "Filesize: " + Filesize; color: "#32cd32"; width: 300}
+                        Text{text: "Filename: " + Name; color: "#32cd32"; elide: Text.ElideRight; width: 290}
+                        Text{text: "Filesize: " + Filesize; color: "#32cd32"; elide: Text.ElideRight; width: 290}
                     }
+
                 }
             }
-
             ListView{
                 width: parent.width
                 height: parent.height

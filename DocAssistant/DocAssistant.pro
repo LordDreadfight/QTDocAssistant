@@ -9,6 +9,7 @@ QT += sql
 
 SOURCES += \
         consolehandler.cpp \
+        databasehandler.cpp \
         main.cpp
 
 RESOURCES += qml.qrc
@@ -24,7 +25,9 @@ else: unix:!android: target.path = /opt/$${TARGET}/bin
 !isEmpty(target.path): INSTALLS += target
 
 HEADERS += \
-    consolehandler.h
+    consolehandler.h \
+    databasehandler.h \
+    initdb.h
 
 contains(ANDROID_TARGET_ARCH,armeabi-v7a) {
     ANDROID_PACKAGE_SOURCE_DIR = \
