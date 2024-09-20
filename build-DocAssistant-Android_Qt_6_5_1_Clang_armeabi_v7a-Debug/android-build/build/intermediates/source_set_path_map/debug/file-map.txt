@@ -1,9 +1,0 @@
-qtproject.docassistant-java-0 C:\Qt\6.5.1\android_armv7\src\android\java\res
-qtproject.docassistant-pngs-1 E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\build\generated\res\pngs\debug
-qtproject.docassistant-resValues-2 E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\build\generated\res\resValues\debug
-qtproject.docassistant-rs-3 E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\build\generated\res\rs\debug
-qtproject.docassistant-mergeDebugResources-4 E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\build\intermediates\incremental\debug\mergeDebugResources\merged.dir
-qtproject.docassistant-mergeDebugResources-5 E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\build\intermediates\incremental\debug\mergeDebugResources\stripped.dir
-qtproject.docassistant-merged_res-6 E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\build\intermediates\merged_res\debug
-qtproject.docassistant-android-build-7 E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\res
-qtproject.docassistant-debug-8 E:\qtapp\build-DocAssistant-Android_Qt_6_5_1_Clang_armeabi_v7a-Debug\android-build\src\debug\res
