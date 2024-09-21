@@ -21,17 +21,21 @@ Item {
                     }
                     Column{
                         padding: 8
-                        Text{text: "Filename: " + Name; color: "#32cd32"; elide: Text.ElideRight; width: 290}
-                        Text{text: "Filesize: " + Filesize; color: "#32cd32"; elide: Text.ElideRight; width: 290}
+                        Text{text: "Filename: " + Name; color: "#32cd32"; elide: Text.ElideMiddle; width: 290}
+                        Text{text: "Filesize: " + Filesize; color: "#32cd32"; elide: Text.ElideMiddle; width: 290}
                     }
-
+                    Rectangle{
+                        height: 32
+                        width: height
+                        radius: height
+                        color: "#000"
+                    }
                 }
             }
             ListView{
                 width: parent.width
                 height: parent.height
                 orientation: ListView.Vertical
-                verticalLayoutDirection: ListView.TopToBottom
                 model: testmodel
                 delegate: listViewModel
             }
