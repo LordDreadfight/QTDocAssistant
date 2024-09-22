@@ -53,9 +53,11 @@ OBJECTS_DIR   = ./
 ####### Files
 
 SOURCES       = ../../consolehandler.cpp \
+		../../databasehandler.cpp \
 		../../main.cpp qrc_qml.cpp \
 		moc_consolehandler.cpp
 OBJECTS       = consolehandler.o \
+		databasehandler.o \
 		main.o \
 		qrc_qml.o \
 		moc_consolehandler.o
@@ -384,7 +386,10 @@ DIST          = /home/beta/Qt/6.7.2/android_armv7/mkspecs/features/spec_pre.prf 
 		/home/beta/Qt/6.7.2/android_armv7/mkspecs/features/exceptions.prf \
 		/home/beta/Qt/6.7.2/android_armv7/mkspecs/features/yacc.prf \
 		/home/beta/Qt/6.7.2/android_armv7/mkspecs/features/lex.prf \
-		../../../../DocAssistant.pro ../../consolehandler.h ../../consolehandler.cpp \
+		../../../../DocAssistant.pro ../../consolehandler.h \
+		../../databasehandler.h \
+		../../initdb.h ../../consolehandler.cpp \
+		../../databasehandler.cpp \
 		../../main.cpp
 QMAKE_TARGET  = libDocAssistant_armeabi-v7a.so
 DESTDIR       = 
@@ -1090,8 +1095,8 @@ distdir: FORCE
 	$(COPY_FILE) --parents $(DIST) $(DISTDIR)/
 	$(COPY_FILE) --parents ../../qml.qrc $(DISTDIR)/
 	$(COPY_FILE) --parents /home/beta/Qt/6.7.2/android_armv7/mkspecs/features/data/dummy.cpp $(DISTDIR)/
-	$(COPY_FILE) --parents ../../consolehandler.h $(DISTDIR)/
-	$(COPY_FILE) --parents ../../consolehandler.cpp ../../main.cpp $(DISTDIR)/
+	$(COPY_FILE) --parents ../../consolehandler.h ../../databasehandler.h ../../initdb.h $(DISTDIR)/
+	$(COPY_FILE) --parents ../../consolehandler.cpp ../../databasehandler.cpp ../../main.cpp $(DISTDIR)/
 
 
 clean: compiler_clean 
@@ -1384,6 +1389,9 @@ consolehandler.o: ../../consolehandler.cpp ../../consolehandler.h \
 		/home/beta/Qt/6.7.2/android_armv7/include/QtCore/qhash.h \
 		/home/beta/Qt/6.7.2/android_armv7/include/QtCore/qvarlengtharray.h
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o consolehandler.o ../../consolehandler.cpp
+
+databasehandler.o: ../../databasehandler.cpp ../../databasehandler.h
+	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o databasehandler.o ../../databasehandler.cpp
 
 main.o: ../../main.cpp /home/beta/Qt/6.7.2/android_armv7/include/QtGui/QGuiApplication \
 		/home/beta/Qt/6.7.2/android_armv7/include/QtGui/qguiapplication.h \
