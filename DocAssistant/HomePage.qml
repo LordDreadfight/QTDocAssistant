@@ -15,29 +15,52 @@ Item {
                 id: listViewModel
                 Item{
                     width: 540 ;height: 56
+
                     Rectangle{
-                        color: index % 2 == 0 ? "#363636" : "#424242"
+                        id: background
+                        color: testlistviewname.currentIndex == index ? "#666" : (index % 2 == 0 ? "#363636" : "#424242")
                         anchors.fill: parent
                     }
+
                     Column{
                         padding: 8
-                        Text{text: "Filename: " + Name; color: "#32cd32"; elide: Text.ElideMiddle; width: 290}
-                        Text{text: "Filesize: " + Filesize; color: "#32cd32"; elide: Text.ElideMiddle; width: 290}
+                        Text{text: "Filename: " + Name; color: "#32cd32"; elide: Text.ElideMiddle; width: 300}
+                        Text{text: "Filesize: " + Filesize; color: "#32cd32"; elide: Text.ElideMiddle; width: 300}
                     }
                     Rectangle{
-                        height: 32
+                        x: 340
+                        height: 36
                         width: height
                         radius: height
-                        color: "#000"
+                        color: "#242424"
+                        anchors.verticalCenter: parent.verticalCenter
+                        border.width: 4
+                        border.color: "#565656"
+                        Text {
+                            text: ">"
+                            color: "#565656"
+                            anchors.centerIn: parent
+                            font.pointSize: 24
+                            font.bold: true
+                            anchors.margins: 0
+                            horizontalAlignment: Text.AlignHCenter
+                            verticalAlignment: Text.AlignVCenter
+                        }
+                    }
+                    MouseArea{
+                        anchors.fill: parent
+                        onClicked: testlistviewname.currentIndex = index
                     }
                 }
             }
             ListView{
+                id: testlistviewname
                 width: parent.width
                 height: parent.height
                 orientation: ListView.Vertical
                 model: testmodel
                 delegate: listViewModel
+
             }
         }
         Rectangle {
