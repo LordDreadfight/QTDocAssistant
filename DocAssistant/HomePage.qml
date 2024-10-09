@@ -36,15 +36,32 @@ Item {
                         anchors.verticalCenter: parent.verticalCenter
                         border.width: 4
                         border.color: "#565656"
-                        Text {
-                            text: ">"
+                        z: 1
+                        Rectangle{
+                            width: 12
+                            height: 2
+                            rotation: 45
+                            anchors.horizontalCenter: parent.horizontalCenter
+                            anchors.topMargin: 13
+                            anchors.top: parent.top
                             color: "#565656"
-                            anchors.centerIn: parent
-                            font.pointSize: 24
-                            font.bold: true
-                            anchors.margins: 0
-                            horizontalAlignment: Text.AlignHCenter
-                            verticalAlignment: Text.AlignVCenter
+                        }
+                        Rectangle{
+                            width: 12
+                            height: 2
+                            rotation: -45
+                            anchors.horizontalCenter: parent.horizontalCenter
+                            anchors.bottomMargin: 13
+                            anchors.bottom: parent.bottom
+                            color: "#565656"
+                        }
+                        MouseArea{
+                            anchors.fill: parent
+                            onClicked: {
+                                testlistviewname.currentIndex = index
+                                view.setCurrentIndex(1) //  switch to detailed view
+                                console.log("I have been pushed")
+                            }
                         }
                     }
                     MouseArea{
