@@ -82,11 +82,43 @@ Item {
         }
         Rectangle {
             id: detailedPage
-            color: "#000"
-            Text {
-                text: qsTr("secondpage")
-                anchors.centerIn: parent
-                color: "green"
+            color: "#242424"
+            Column{
+                spacing: 5
+                padding: 8
+                Text{
+                    text: "Filename"
+                    color: "#32cd32"
+                }
+
+                CustomTextField{
+                    id: filename
+                    placeholderText: "write Filename here..."
+                }
+
+                Row{
+                    spacing: 5
+                    Column{
+                        spacing: 5
+                        Text {
+                            text: "Filetype"
+                            color: "#32cd32"
+                        }
+                        CustomComboBox{
+                            model: [".png", ".gif", ".jpg", ".jpeg"]
+                        }
+                    }
+                    Column{
+                        spacing: 5
+                        Text {
+                            text: "Category"
+                            color: "#32cd32"
+                        }
+                        CustomComboBox{
+                            model: ["Important", "Receipt", "Gov", "Tutorial", "Other"]
+                        }
+                    }
+                }
             }
         }
     }
