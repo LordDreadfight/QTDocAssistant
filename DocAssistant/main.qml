@@ -1,6 +1,7 @@
 import QtQuick
 import QtQuick.Controls
 import QtMultimedia
+
 Window {
     width: 540
     height: 1200
@@ -162,6 +163,7 @@ Window {
             console.log("Stuff logged:" + megastring);
         }
     }
+
     function currentPageTitle(){
         var loader = pageLoader.source
         if(loader == "HomePage.qml"){
@@ -409,7 +411,7 @@ Window {
     CaptureSession{
         camera: Camera{
             id: m_camera
-            focusMode: Camera.FocusModeAuto
+            focusMode: Camera.Foc
 
         }
         videoOutput: viewfinder
@@ -472,6 +474,7 @@ Window {
                 onClicked: {
                     cameraPreview_s.visible = false
                     m_camera.active = false;
+                    m_camera.stop()
                 }
             }
             Rectangle{

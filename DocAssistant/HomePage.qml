@@ -11,32 +11,37 @@ Item {
         Rectangle {
             id: listViewPage
             color: "#363636"
+
             Component{
                 id: listViewModel
                 Item{
-                    width: 540 ;height: 56
+                    width: parent.width ;height: 52
 
                     Rectangle{
                         id: background
                         color: testlistviewname.currentIndex == index ? "#666" : (index % 2 == 0 ? "#363636" : "#424242")
                         anchors.fill: parent
                     }
-
                     Column{
                         padding: 8
-                        Text{text: "Filename: " + Name; color: "#32cd32"; elide: Text.ElideMiddle; width: 300}
-                        Text{text: "Filesize: " + Filesize; color: "#32cd32"; elide: Text.ElideMiddle; width: 300}
+                        anchors.left: parent.left
+                        anchors.right: detailsButton.left
+                        anchors.rightMargin: 6
+                        Text{text: "Filename: " + Name; color: "#32cd32"; elide: Text.ElideMiddle; width: parent.width}
+                        Text{text: "Filesize: " + Filesize; color: "#32cd32"; elide: Text.ElideMiddle; width: parent.width}
                     }
                     Rectangle{
-                        x: 340
+                        id: detailsButton
                         height: 36
                         width: height
                         radius: height
                         color: "#242424"
                         anchors.verticalCenter: parent.verticalCenter
-                        border.width: 4
+                        border.width: 2
                         border.color: "#565656"
                         z: 1
+                        anchors.right: parent.right
+                        anchors.rightMargin: 8
                         Rectangle{
                             width: 12
                             height: 2
@@ -60,7 +65,6 @@ Item {
                             onClicked: {
                                 testlistviewname.currentIndex = index
                                 view.setCurrentIndex(1) //  switch to detailed view
-                                console.log("I have been pushed")
                             }
                         }
                     }
@@ -105,7 +109,7 @@ Item {
                             color: "#32cd32"
                         }
                         CustomComboBox{
-                            model: [".png", ".gif", ".jpg", ".jpeg"]
+                            model: [".png", ".gif", ".jpg", ".jpeg", ".pdf"]
                         }
                     }
                     Column{
@@ -146,8 +150,8 @@ Item {
     ListModel{
         id: testmodel
         ListElement{
-            Name: "Screenshot from 2024-09-08 17-59-53.png"
-            Filesize: "2.3 MB"
+            Name: "Screenshot from this is a longer text to test if elide works 2024-09-08 17-59-53.png"
+            Filesize: "2.8 MB"
             ID: "1"
         }
         ListElement{
