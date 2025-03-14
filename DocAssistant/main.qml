@@ -1,6 +1,7 @@
 import QtQuick
 import QtQuick.Controls
 import QtMultimedia
+import Qt.labs.platform
 
 Window {
     width: 540
@@ -156,11 +157,11 @@ Window {
             }
         }
     }
-    function logSumStuff(megastring){
-        if(megastring === null){
+    function customlog(string){
+        if(string === null){
             console.log("the string input is empty so i assume everything is fine!");
         }else{
-            console.log("Stuff logged:" + megastring);
+            console.log("String logged:" + string);
         }
     }
 
@@ -411,7 +412,7 @@ Window {
     CaptureSession{
         camera: Camera{
             id: m_camera
-            focusMode: Camera.Foc
+            focusMode: Camera.FocusModeAuto
 
         }
         videoOutput: viewfinder
@@ -450,7 +451,8 @@ Window {
                 onEntered: parent.color="#00ff00"
                 onExited: parent.color="#32cd32"
                 onClicked: {
-                    m_imageCapture.captureToFile("Internal shared Storage/Pictures/DocAssistant")
+                    m_imageCapture.captureToFile(StandardPaths.writableLocation(StandardPaths.PicturesLocation) & "/DocAssistant")
+                    customlog(StandardPaths.writableLocation(StandardPaths.PicturesLocation) & "/DocAssistant")
                 }
             }
         }
